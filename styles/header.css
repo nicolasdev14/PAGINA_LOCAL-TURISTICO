@@ -1,0 +1,20 @@
+
+.container {
+    margin: 70px 400px 0px 400px;
+}
+
+.container div:nth-child(3) {
+    padding-block: 40px;
+}
+
+
+header div > img {
+    height: 660px;
+    width: 1120px;
+    border-radius: 28px;
+}
+
+header div p {
+    margin-top: 24px;
+    text-align: center;
+}
