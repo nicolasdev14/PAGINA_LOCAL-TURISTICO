@@ -1,3 +1,31 @@
 .center {
     margin: 0px 400px 0px 400px;
 }
+
+.title-list {
+    padding-block: 64px;
+}
+
+
+.image {
+    width: 1120px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 28px;
+    margin-bottom: 20px;
+}
+.margin-4 {
+    margin-bottom: 4px;
+}
+
+.familia {
+    color: pink;
+}
+
+.casais {
+    color: purple;
+}
+
+.orçamento {
+    color: orange;
+}

@@ -4,6 +4,13 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    
+    ::-webkit-scrollbar {
+        display: none;
+    }
+    
+
+
 }
 
 
@@ -33,6 +40,7 @@ body {
     background-color: var(--background-default);
     color: var(--text-primary);
     user-select: none;
+    
 }
 
 
@@ -44,6 +52,10 @@ h1 {
 
 h2 {
     font: var(--h2);
+}
+
+h4 {
+    font: var(--h3);
 }
 
 header p {
@@ -61,6 +73,10 @@ p {
     font: var(--headline);
     color: var(--text-headline);
     text-transform: uppercase;
+}
+
+h3 {
+    font: var(--h3);
 }
 
 

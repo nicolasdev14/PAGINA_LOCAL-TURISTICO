@@ -1,6 +1,30 @@
+div span {
+    font-weight: bold;
+}
 
-.title-list {
-    padding-block: 64px;
+a {
+    font-weight: bold;
+    text-decoration: none;
+    color: blueviolet;
+}
+
+.card { 
+    margin-bottom: 48px;
+}
+
+section hr {
+    margin-bottom: 80px;
+    border: 1px solid #D9D9D9;
+    width: 1120px;
+}
+
+footer {
+    width: 1120px;
+    height: 100px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 
