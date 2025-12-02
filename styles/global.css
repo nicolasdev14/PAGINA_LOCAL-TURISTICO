@@ -35,11 +35,6 @@ body {
     user-select: none;
 }
 
-.headline {
-    font: var(--headline);
-    color: var(--text-headline);
-    text-transform: uppercase;
-}
 
 
 
@@ -47,12 +42,27 @@ h1 {
     font: var(--h1);
 }
 
-p {
+h2 {
+    font: var(--h2);
+}
+
+header p {
     font-family: var(--f);
     font-size: 16px;
     font-style: italic;
-    
 }
+
+p {
+    font-family: var(--f);
+    font-size: 16px;
+}
+
+.headline {
+    font: var(--headline);
+    color: var(--text-headline);
+    text-transform: uppercase;
+}
+
 
 
 
